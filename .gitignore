@@ -33,3 +33,15 @@ Poise/Pods/
 .AppleDouble
 .LSOverride
 Thumbs.db
+
+# Training data images (too large)
+backend/ml/data/train/
+backend/ml/data/test/
+backend/ml/data/valid/
+backend/ml/data/*.zip
+backend/ml/data/images/
+
+# Large binary files
+pose_landmarker.task
+mlflow.db
+*.zip
