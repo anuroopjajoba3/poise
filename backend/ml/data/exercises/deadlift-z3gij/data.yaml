@@ -1,0 +1,13 @@
+names:
+- Bad Form
+- Good Form
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: deadlift-z3gij
+  url: https://universe.roboflow.com/damario-denny/deadlift-z3gij/dataset/1
+  version: 1
+  workspace: damario-denny
+test: ../test/images
+train: ../train/images
+val: ../valid/images

@@ -1,0 +1,12 @@
+names:
+- Squat
+nc: 1
+roboflow:
+  license: Public Domain
+  project: exercise-pose-detection
+  url: https://universe.roboflow.com/final-year-project-uyw4z/exercise-pose-detection/dataset/1
+  version: 1
+  workspace: final-year-project-uyw4z
+test: ../test/images
+train: ../train/images
+val: ../valid/images

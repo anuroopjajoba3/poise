@@ -1,0 +1,13 @@
+names:
+- push-down
+- push-up
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: push-fsmik
+  url: https://universe.roboflow.com/sss-fjvsv/push-fsmik/dataset/1
+  version: 1
+  workspace: sss-fjvsv
+test: ../test/images
+train: ../train/images
+val: ../valid/images

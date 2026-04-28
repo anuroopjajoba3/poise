@@ -1,0 +1,14 @@
+names:
+- correct
+- dumbell
+- incorrect
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: dumbbell-biceps-curl-detection
+  url: https://universe.roboflow.com/humanarm/dumbbell-biceps-curl-detection/dataset/1
+  version: 1
+  workspace: humanarm
+test: ../test/images
+train: ../train/images
+val: ../valid/images

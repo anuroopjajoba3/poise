@@ -1,0 +1,12 @@
+names:
+- downdog
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: yoga-pose-frxyl
+  url: https://universe.roboflow.com/suryansh/yoga-pose-frxyl/dataset/1
+  version: 1
+  workspace: suryansh
+test: ../test/images
+train: ../train/images
+val: ../valid/images

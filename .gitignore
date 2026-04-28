@@ -1,0 +1,35 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+*.log
+mlruns/
+
+# ML models (too large for GitHub)
+backend/ml/models/*.pt
+backend/ml/data/*.csv
+
+# Xcode
+Poise/.git/
+Poise/build/
+Poise/DerivedData/
+Poise/*.xcworkspace/xcuserdata/
+Poise/*.xcodeproj/xcuserdata/
+Poise/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.DS_Store
+Poise/Poise.xcodeproj/xcuserdata/
+Poise/Pods/
+
+# CoreML (regeneratable)
+*.mlmodelc/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
