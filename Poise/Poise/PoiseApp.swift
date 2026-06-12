@@ -619,7 +619,7 @@ struct WorkoutView: View {
         ZStack {
             CameraPreview(manager: camera).ignoresSafeArea()
             GeometryReader { geo in
-                RealSkeletonOverlay(joints: camera.poseResult.joints, frameSize: geo.size)
+                RealSkeletonOverlay(joints: camera.poseResult.joints, frameSize: geo.size, isGoodForm: camera.poseResult.isGoodForm)
             }.ignoresSafeArea()
 
             VStack {
